@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Poisson d'Avril</title>
+<style>
+  body { text-align:center; font-family:sans-serif; margin-top:50px; }
+  .poisson { font-size:50px; animation: bounce 1s infinite; }
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+</style>
+</head>
+<body>
+<h1>📄 Document important</h1>
+<button onclick="aprilFool()">Ouvrir</button>
+
+<script>
+function aprilFool() {
+  document.body.innerHTML = "<h1>🐟 Poisson d'Avril ! 🐟</h1><p>Ne paniquez pas 😄</p>";
+}
+</script>
+</body>
+</html>
